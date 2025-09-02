@@ -1,0 +1,7 @@
+POST https://localhost:7123/products
+Content-Type: application/json
+
+{
+  "Name": "Laptop",
+  "Price": 15000
+}
